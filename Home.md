@@ -6,6 +6,7 @@ Resources
 
 Game loop:
 
+```
   +--> Gather Resources --+
   |                       |
   |                       V
@@ -24,3 +25,4 @@ Game loop:
   |                 Sell seeds
   |                       |
   +--------  ???  --------+
+```
